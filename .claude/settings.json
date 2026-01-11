@@ -1,0 +1,48 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(gh *)",
+      "Bash(poetry *)",
+      "Bash(poetry run *)",
+      "Bash(alembic *)",
+      "Bash(uvicorn *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Bash(pytest *)",
+      "Bash(python -m pytest *)",
+      "Bash(black *)",
+      "Bash(ruff *)",
+      "Bash(mypy *)",
+      "Bash(eslint *)",
+      "Bash(prettier *)",
+      "Bash(ls *)",
+      "Bash(tree *)",
+      "Bash(mkdir *)",
+      "Bash(touch *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Read(*)",
+      "Write(docs/*)",
+      "Write(src/*)",
+      "Write(tests/*)",
+      "Write(alembic/*)",
+      "Write(.claude/*)",
+      "Write(CLAUDE.md)",
+      "Write(README.md)",
+      "Write(pyproject.toml)",
+      "Write(package.json)",
+      "Write(tsconfig.json)"
+    ],
+    "deny": [
+      "Bash(rm -rf /)",
+      "Bash(rm -rf /*)",
+      "Bash(sudo *)",
+      "Write(.env)",
+      "Write(.env.*)",
+      "Write(*credentials*)",
+      "Write(*secret*)",
+      "Write(*password*)"
+    ]
+  }
+}
